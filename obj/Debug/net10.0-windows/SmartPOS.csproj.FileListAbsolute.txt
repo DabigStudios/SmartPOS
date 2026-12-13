@@ -1,0 +1,10 @@
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.csproj.AssemblyReference.cache
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.FormLogin.resources
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.FormMain.resources
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.UserControls..resources
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.UserControls.UcProduk.resources
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.csproj.GenerateResource.cache
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.AssemblyInfoInputs.cache
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.AssemblyInfo.cs
+C:\Users\DF\source\repos\SmartPOS\obj\Debug\net10.0-windows\SmartPOS.csproj.CoreCompileInputs.cache
