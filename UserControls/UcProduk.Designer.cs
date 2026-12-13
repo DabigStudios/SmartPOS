@@ -154,7 +154,6 @@
             dgvProduk.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvProduk.Size = new Size(553, 250);
             dgvProduk.TabIndex = 10;
-            dgvProduk.CellContentClick += dgvProduk_CellContentClick;
             // 
             // UcProduk
             // 

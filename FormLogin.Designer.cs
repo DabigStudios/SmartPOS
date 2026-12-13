@@ -91,8 +91,6 @@
         }
 
         #endregion
-
-        private TextBox textBox1;
         private TextBox txtPassword;
         private Label label1;
         private Button btnLogin;

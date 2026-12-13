@@ -32,13 +32,13 @@
             button1 = new Button();
             pnlSidebar = new Panel();
             btnProduk = new Button();
-            button4 = new Button();
+            btnLogout = new Button();
             btnTransaksi = new Button();
             btnDashboard = new Button();
             pnlHeader = new Panel();
+            lblTitle = new Label();
             lblUserInfo = new Label();
             pnlContent = new Panel();
-            lblTitle = new Label();
             pnlSidebar.SuspendLayout();
             pnlHeader.SuspendLayout();
             SuspendLayout();
@@ -65,7 +65,7 @@
             // 
             pnlSidebar.BackColor = Color.FromArgb(10, 94, 74);
             pnlSidebar.Controls.Add(btnProduk);
-            pnlSidebar.Controls.Add(button4);
+            pnlSidebar.Controls.Add(btnLogout);
             pnlSidebar.Controls.Add(btnTransaksi);
             pnlSidebar.Controls.Add(btnDashboard);
             pnlSidebar.Dock = DockStyle.Left;
@@ -83,17 +83,17 @@
             btnProduk.Text = "Produk";
             btnProduk.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btnLogout
             // 
-            button4.BackColor = Color.Red;
-            button4.FlatStyle = FlatStyle.Popup;
-            button4.ForeColor = Color.White;
-            button4.Location = new Point(74, 317);
-            button4.Name = "button4";
-            button4.Size = new Size(75, 23);
-            button4.TabIndex = 3;
-            button4.Text = "Logout";
-            button4.UseVisualStyleBackColor = false;
+            btnLogout.BackColor = Color.Red;
+            btnLogout.FlatStyle = FlatStyle.Popup;
+            btnLogout.ForeColor = Color.White;
+            btnLogout.Location = new Point(74, 317);
+            btnLogout.Name = "btnLogout";
+            btnLogout.Size = new Size(75, 23);
+            btnLogout.TabIndex = 3;
+            btnLogout.Text = "Logout";
+            btnLogout.UseVisualStyleBackColor = false;
             // 
             // btnTransaksi
             // 
@@ -123,6 +123,16 @@
             pnlHeader.Size = new Size(580, 57);
             pnlHeader.TabIndex = 1;
             // 
+            // lblTitle
+            // 
+            lblTitle.AutoSize = true;
+            lblTitle.Font = new Font("Segoe UI", 12F);
+            lblTitle.Location = new Point(3, 33);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(39, 21);
+            lblTitle.TabIndex = 2;
+            lblTitle.Text = "Title";
+            // 
             // lblUserInfo
             // 
             lblUserInfo.AutoSize = true;
@@ -140,16 +150,6 @@
             pnlContent.Name = "pnlContent";
             pnlContent.Size = new Size(580, 393);
             pnlContent.TabIndex = 2;
-            // 
-            // lblTitle
-            // 
-            lblTitle.AutoSize = true;
-            lblTitle.Font = new Font("Segoe UI", 12F);
-            lblTitle.Location = new Point(3, 33);
-            lblTitle.Name = "lblTitle";
-            lblTitle.Size = new Size(39, 21);
-            lblTitle.TabIndex = 2;
-            lblTitle.Text = "Title";
             // 
             // FormMain
             // 
@@ -173,12 +173,10 @@
         private Button button1;
         private Panel pnlSidebar;
         private Button btnDashboard;
-        private Button button2;
-        private Button button4;
+        private Button btnLogout;
         private Button btnTransaksi;
         private Button btnProduk;
         private Panel pnlHeader;
-        private Label label1;
         private Label lblUserInfo;
         private Label lblTitle;
     }

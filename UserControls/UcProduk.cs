@@ -104,8 +104,93 @@ public partial class UcProduk : UserControl
                 );
         } catch (SqlException ex)
         {
-
+            if(ex.Number == 2627)
+            {
+                MessageBox.Show("Kode Produk Sudah Terdaftar, Gunakan kode yang lain!",
+                                "Duplikat", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            else
+            {
+                MessageBox.Show("Gagal menyimpan data:" + ex.Message, "Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 
+    private void btnUbah_Click(object sender, EventArgs e)
+    {
+        if (_selectedId == 0)
+        {
+            MessageBox.Show("Klik salah satu baris produk di tabel terlebih dahulu!");
+            return;
+        }
+        if (!IsValid()) return;
+        string sql = @"UPDATE Products SET ProductCode = @kode, ProductName = @nama,
+                       CategoryId = @kat, Price = @harga, Stock = @stok WHERE ProductId = @id";
+
+        Db.Execute(
+            sql,
+            new SqlParameter("@kode", txtKode.Text.Trim()),
+            new SqlParameter("@nama", txtKode.Text.Trim()),
+            new SqlParameter("@kat", cmbKategori.SelectedValue),
+            new SqlParameter("@harga", numHarga.Value),
+            new SqlParameter("@stok", (int)numStok.Value),
+            new SqlParameter("@id", _selectedId)
+            );
+        LoadData(txtCari.Text);
+        ClearForm();
+        MessageBox.Show("Data Produk berhasil Diubah", "Sukses",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+    }
+
+    private void btnHapus_Click(object sender, EventArgs e)
+    {
+        if(_selectedId == 0)
+        {
+            MessageBox.Show("Pilih data yang akan dihapus terlebih dahulu!");
+            return;
+        }
+        var confirm = MessageBox.Show("Yakin ignin menghapus produk ini?", "Konfirmasi",
+                                       MessageBoxButtons.OK, MessageBoxIcon.Question);
+
+        if(confirm == DialogResult.Yes)
+        {
+            try
+            {
+                Db.Execute("DEELETE FROM Products WHERE ProductId = @id",
+                            new SqlParameter("@id", _selectedId)
+                );
+                LoadData(txtCari.Text);
+                ClearForm();
+            }
+            catch (SqlException)
+            {
+                MessageBox.Show("Produk tidak bisa dihapus karena sudah masuk transaksi.",
+                                "Gagal Hapus", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+    }
+
+    private void btnReset_Click(object sender, EventArgs e)
+    {
+        ClearForm();
+    }
+
+    private void txtCari_TextChanged(object sender, EventArgs e)
+    {
+        LoadData(txtCari.Text.Trim());
+    }
+
+    private void dgvProduk_CellClick(object sender, DataGridViewCellEventArgs e)
+    {
+        if (e.RowIndex < 0) return;
+
+        var row = dgvProduk.Rows[e.RowIndex];
+        _selectedId = Convert.ToInt32(row.Cells["ProductId"].Value);
+        txtKode.Text = row.Cells["Kode"].Value.ToString();
+        txtNama.Text = row.Cells["Nama Produk"].Value.ToString();
+        cmbKategori.SelectedValue = row.Cells["CategoryId"].Value;
+        numHarga.Value = Convert.ToDecimal(row.Cells["Harga"].Value);
+        numStok.Value = Convert.ToInt32(row.Cells["Stok"].Value);
+    }
 }

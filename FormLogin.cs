@@ -52,8 +52,8 @@ public partial class FormLogin : Form
         Session.FullName = dt.Rows[0]["Fullname"].ToString()!;
         Session.Role = dt.Rows[0]["Role"].ToString()!;
 
-        //var main = new FormMain();
-        //main.Show();
-        //this.Hide();
+        var main = new FormMain();
+        main.Show();
+        this.Hide();
     }
 }
