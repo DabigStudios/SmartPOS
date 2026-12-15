@@ -87,7 +87,7 @@ public partial class UcProduk : UserControl
 
         try
         {
-            string sql = @"INSERT INTO Products (ProductCode, ProductName, CategoryId, Price
+            string sql = @"INSERT INTO Products (ProductCode, ProductName, CategoryId, Price,
                            Stock) VALUES (@kode, @nama, @kat, @harga, @stok)";
             Db.Execute(
                 sql,
@@ -150,14 +150,14 @@ public partial class UcProduk : UserControl
             MessageBox.Show("Pilih data yang akan dihapus terlebih dahulu!");
             return;
         }
-        var confirm = MessageBox.Show("Yakin ignin menghapus produk ini?", "Konfirmasi",
-                                       MessageBoxButtons.OK, MessageBoxIcon.Question);
+        var confirm = MessageBox.Show("Yakin ingin menghapus produk ini?", "Konfirmasi",
+                                       MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
         if(confirm == DialogResult.Yes)
         {
             try
             {
-                Db.Execute("DEELETE FROM Products WHERE ProductId = @id",
+                Db.Execute("DELETE FROM Products WHERE ProductId = @id",
                             new SqlParameter("@id", _selectedId)
                 );
                 LoadData(txtCari.Text);

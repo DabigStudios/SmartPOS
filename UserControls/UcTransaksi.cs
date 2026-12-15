@@ -162,7 +162,7 @@ public partial class UcTransaksi : UserControl
             return;
         }
 
-        string invoiceNo = $"INV--{DateTime.Now:yyyMMddHHmmss}";
+        string invoiceNo = $"INV-{DateTime.Now:yyyMMddHHmmss}";
         decimal bayar = numBayar.Value;
         decimal kembali = bayar - total;
 
@@ -174,7 +174,7 @@ public partial class UcTransaksi : UserControl
         {
             //simpan header transaksi lalu ambil TransactionId baru
             string sqlHeader = @"INSERT INTO Transactions (InvoiceNo,
-                                 TransactionDate, UserId, TotalAmount
+                                 TransactionDate, UserId, TotalAmount,
                                  PayAmount, ChangeAmount) OUTPUT 
                                  INSERTED.TransactionId VALUES (@inv, 
                                  GETDATE(), @uid, @tot, @pay, @chg)";
@@ -192,7 +192,7 @@ public partial class UcTransaksi : UserControl
             {
                 string sqlDet = @"INSERT INTO TransactionDetails (TransactionId,
                                   ProductId, Qty, Price, Subtotal) VALUES (@tid,
-                                  @pid, @qty, @prc, @sub";
+                                  @pid, @qty, @prc, @sub)";
                 using var cmdDet = new SqlCommand(sqlDet, conn, trans);
                 cmdDet.Parameters.AddWithValue("@tid", transId);
                 cmdDet.Parameters.AddWithValue("@pid", item["ProductId"]);
