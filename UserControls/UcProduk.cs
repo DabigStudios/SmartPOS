@@ -36,7 +36,7 @@ public partial class UcProduk : UserControl
         string sql = @"SELECT p.ProductId, p.ProductCode AS [Kode],
                        p.ProductName AS [Nama Produk], c.CategoryName AS [Kategori],
                        p.CategoryId, p.Price AS [Harga], p.Stock AS [Stok]
-                       FROM Products p JOIN Categories c ON p.CategoryId = c CategoryId
+                       FROM Products p JOIN Categories c ON p.CategoryId = c.CategoryId
                        WHERE p.ProductName LIKE @kw OR p.ProductCode LIKE @kw ORDER BY
                        p.ProductId DESC";
 

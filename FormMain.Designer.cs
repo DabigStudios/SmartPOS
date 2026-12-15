@@ -82,6 +82,7 @@
             btnProduk.TabIndex = 4;
             btnProduk.Text = "Produk";
             btnProduk.UseVisualStyleBackColor = true;
+            btnProduk.Click += btnProduk_Click;
             // 
             // btnLogout
             // 
@@ -94,6 +95,7 @@
             btnLogout.TabIndex = 3;
             btnLogout.Text = "Logout";
             btnLogout.UseVisualStyleBackColor = false;
+            btnLogout.Click += btnLogout_Click;
             // 
             // btnTransaksi
             // 
@@ -103,6 +105,7 @@
             btnTransaksi.TabIndex = 2;
             btnTransaksi.Text = "Transaksi";
             btnTransaksi.UseVisualStyleBackColor = true;
+            btnTransaksi.Click += btnTransaksi_Click;
             // 
             // btnDashboard
             // 
@@ -112,6 +115,7 @@
             btnDashboard.TabIndex = 0;
             btnDashboard.Text = "Dashboard";
             btnDashboard.UseVisualStyleBackColor = true;
+            btnDashboard.Click += btnDashboard_Click;
             // 
             // pnlHeader
             // 
@@ -137,7 +141,7 @@
             // 
             lblUserInfo.AutoSize = true;
             lblUserInfo.Font = new Font("Segoe UI", 12F);
-            lblUserInfo.Location = new Point(507, 33);
+            lblUserInfo.Location = new Point(495, 33);
             lblUserInfo.Name = "lblUserInfo";
             lblUserInfo.Size = new Size(73, 21);
             lblUserInfo.TabIndex = 1;

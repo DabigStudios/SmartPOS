@@ -15,7 +15,7 @@ public partial class FormMain : Form
     public FormMain()
     {
         InitializeComponent();
-        lblUserInfo.Text = $"{Session.FullName}({Session.Role})";
+        lblUserInfo.Text = $"{Session.FullName} ({Session.Role})";
         //Halaman pertama yang dibuka adalah manajemen produk
         LoadPage(new UcProduk(), "Manajemen Data Produk", btnProduk);
     }
@@ -51,7 +51,7 @@ public partial class FormMain : Form
 
     private void btnTransaksi_Click(object sender, EventArgs e)
     {
-        LoadPage(new UcTransaksi(), "TransaksiKasir(POS)", btnTransaksi);
+        LoadPage(new UcTransaksi(), "Transaksi Kasir(POS)", btnTransaksi);
     }
 
     private void btnDashboard_Click(object sender, EventArgs e)

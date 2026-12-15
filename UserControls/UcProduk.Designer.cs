@@ -99,6 +99,7 @@
             btnSimpan.TabIndex = 5;
             btnSimpan.Text = "Simpan";
             btnSimpan.UseVisualStyleBackColor = false;
+            btnSimpan.Click += btnSimpan_Click;
             // 
             // btnReset
             // 
@@ -110,6 +111,7 @@
             btnReset.TabIndex = 6;
             btnReset.Text = "Reset";
             btnReset.UseVisualStyleBackColor = false;
+            btnReset.Click += btnReset_Click;
             // 
             // btnHapus
             // 
@@ -121,6 +123,7 @@
             btnHapus.TabIndex = 7;
             btnHapus.Text = "Hapus";
             btnHapus.UseVisualStyleBackColor = false;
+            btnHapus.Click += btnHapus_Click;
             // 
             // btnUbah
             // 
@@ -132,6 +135,7 @@
             btnUbah.TabIndex = 8;
             btnUbah.Text = "Ubah";
             btnUbah.UseVisualStyleBackColor = false;
+            btnUbah.Click += btnUbah_Click;
             // 
             // txtCari
             // 
