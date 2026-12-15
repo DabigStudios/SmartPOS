@@ -92,7 +92,7 @@ public partial class UcProduk : UserControl
             Db.Execute(
                 sql,
                 new SqlParameter("@kode", txtKode.Text.Trim()),
-                new SqlParameter("@nama", txtKode.Text.Trim()),
+                new SqlParameter("@nama", txtNama.Text.Trim()),
                 new SqlParameter("@kat", cmbKategori.SelectedValue),
                 new SqlParameter("@harga", numHarga.Value),
                 new SqlParameter("@stok", (int)numStok.Value)
@@ -131,7 +131,7 @@ public partial class UcProduk : UserControl
         Db.Execute(
             sql,
             new SqlParameter("@kode", txtKode.Text.Trim()),
-            new SqlParameter("@nama", txtKode.Text.Trim()),
+            new SqlParameter("@nama", txtNama.Text.Trim()),
             new SqlParameter("@kat", cmbKategori.SelectedValue),
             new SqlParameter("@harga", numHarga.Value),
             new SqlParameter("@stok", (int)numStok.Value),

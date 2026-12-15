@@ -16,7 +16,7 @@ public static class Db
     {
         using var conn = new SqlConnection(ConnString);
         using var cmd = new SqlCommand(sql, conn);
-        if(parameters != null)
+        if (parameters != null)
         {
             cmd.Parameters.AddRange(parameters);
         }

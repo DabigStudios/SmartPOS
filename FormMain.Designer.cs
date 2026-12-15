@@ -139,13 +139,15 @@
             // 
             // lblUserInfo
             // 
+            lblUserInfo.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblUserInfo.AutoSize = true;
             lblUserInfo.Font = new Font("Segoe UI", 12F);
-            lblUserInfo.Location = new Point(495, 33);
+            lblUserInfo.Location = new Point(360, 33);
             lblUserInfo.Name = "lblUserInfo";
             lblUserInfo.Size = new Size(73, 21);
             lblUserInfo.TabIndex = 1;
             lblUserInfo.Text = "User Info";
+            lblUserInfo.TextAlign = ContentAlignment.MiddleRight;
             // 
             // pnlContent
             // 

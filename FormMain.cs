@@ -56,7 +56,7 @@ public partial class FormMain : Form
 
     private void btnDashboard_Click(object sender, EventArgs e)
     {
-        //LoadPage(new UcDashboard()"Dashboard & Grafik Penjualan", btnDashboard);
+        LoadPage(new UcDashboard(), "Dashboard & Grafik Penjualan", btnDashboard);
     }
 
     private void btnLogout_Click(object sender, EventArgs e)

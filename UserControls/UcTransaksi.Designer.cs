@@ -52,11 +52,12 @@
             cmbProduk.Name = "cmbProduk";
             cmbProduk.Size = new Size(121, 23);
             cmbProduk.TabIndex = 0;
+            cmbProduk.SelectedIndexChanged += cmbProduk_SelectedIndexChanged;
             // 
             // lblHargaInfo
             // 
             lblHargaInfo.AutoSize = true;
-            lblHargaInfo.Location = new Point(174, 39);
+            lblHargaInfo.Location = new Point(174, 21);
             lblHargaInfo.Name = "lblHargaInfo";
             lblHargaInfo.Size = new Size(39, 15);
             lblHargaInfo.TabIndex = 1;
@@ -65,7 +66,7 @@
             // lblStokInfo
             // 
             lblStokInfo.AutoSize = true;
-            lblStokInfo.Location = new Point(279, 39);
+            lblStokInfo.Location = new Point(174, 46);
             lblStokInfo.Name = "lblStokInfo";
             lblStokInfo.Size = new Size(30, 15);
             lblStokInfo.TabIndex = 2;
@@ -73,7 +74,7 @@
             // 
             // numQty
             // 
-            numQty.Location = new Point(345, 31);
+            numQty.Location = new Point(360, 31);
             numQty.Maximum = new decimal(new int[] { 1000, 0, 0, 0 });
             numQty.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             numQty.Name = "numQty";
@@ -118,7 +119,7 @@
             lblTotal.AutoSize = true;
             lblTotal.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
             lblTotal.ForeColor = Color.ForestGreen;
-            lblTotal.Location = new Point(285, 297);
+            lblTotal.Location = new Point(269, 297);
             lblTotal.Name = "lblTotal";
             lblTotal.Size = new Size(64, 30);
             lblTotal.TabIndex = 7;
